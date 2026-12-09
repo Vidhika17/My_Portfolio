@@ -1,2 +1,2 @@
 # my_portfolio
-A website that contains information about Vidhika.
+Vidhika's Digital Portfolio
