@@ -1,18 +1,18 @@
 const sections = document.querySelectorAll('section');
 const navLinks = document.querySelectorAll(".nav-link");
 
-const observer = new IntersectionObserver(callback, options);
-
 const options = {
     root: null,
-    rootMargin: '0px',
+    rootMargin: '-30% 0px -60% 0px',
     threshold: 0 
 };
+
+const observer = new IntersectionObserver(callback, options);
 
 function callback(entries) {
     entries.forEach(function(entry){
         if(entry.isIntersecting) {
-            const currentSectionId = entry.target.id;
+            const currentSection = entry.target.id;
             navLinks.forEach(function(link){
                 link.classList.remove("active");
                 link.removeAttribute("aria-current");

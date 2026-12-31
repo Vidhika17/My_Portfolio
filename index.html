@@ -6,13 +6,16 @@
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
         <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
         <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Kalam:wght@300;400;700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
     </head>
     <body>
         <nav class="navbar sm:navbar-expand bg-1 fg-2">
             <div class="container-fluid">
                 <a class="navbar-brand" href="./index.html">Vidhika Neema</a>
                 <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
                 </button>
                 <dialog class="drawer drawer-end" id="navbarNavAltMarkup" aria-labelledby="navbarNavAltMarkupLabel">
                 <div class="drawer-header">
@@ -21,70 +24,70 @@
                 </div>
                 <div class="drawer-body">
                     <div class="nav nav-pills navbar-nav">
-                        <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                        <a class="nav-link active" aria-current="location" href="#home">Home</a>
+                        <a class="nav-link" href="#about">About</a>
                         <a class="nav-link" href="#projects">Projects</a>
                         <a class="nav-link" href="#contact">Contact</a>
-            
                         <!-- <a class="nav-link disabled" aria-disabled="true">Disabled</a> -->
                     </div>
                 </div>
                 </dialog>
             </div>
         </nav>
-        <section id="about">
-            <h4>*This website is still under progress.*</h4>
+
+        <section id="home">
             <h1>Vidhika Neema</h1>
-            <!-- <img src="./Images/Vidhika Professional Headshot - UTD.jpg" alt="Headshot of Vidhika Neema" width="160" height="200"/> -->
+        </section>
+        
+        <section id="about">
+            <!-- <p class="announcement">**This website is still under progress.**</p> -->
             <h2>About Me</h2>
-            <h3>Summary:</h3>
-            <p>Hey there! I am so glad you chose to be here. I am a undergraduate freshman at University of Texas at Dallas studying Computer Science while also pursuing a minor in ___.</p>
-            <p> I am currently working on curating my skills in basic frontend and backend to make more projects.</p>
-            <p> I will achieve atleast 2 certficates before the end of Spring 2027 semester.</p>
-            <p> I will then spend my summer researching on the effect of modern technology on human brains. I plan on working with a professor over the course of the summer and end up with a published research paper. </p>
-            <h3> Education: </h3>
-            <ul>
-                <li>Bachelors of Science in Computer Science, University of Texas at Dallas</li>
-            </ul>
-            <h3>Skills:</h3> 
-            <ul>
-                <li>Java</li>
-                <li>C++</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>Python</li>
-            </ul>
-            <h3>Certifications:</h3>
-            <ul>
-                <li>A</li>
-            </ul>
-            <hr>
+            <div class="container1">
+                <div class="summary">
+                    <img class="image" src="./Images/Vidhika Professional Headshot - UTD.jpg" alt="Headshot of Vidhika Neema" width="170" height="210"/>
+                    <p class="wrap-text">Hey there! I am so glad you chose to be here. I am a undergraduate freshman at University of Texas at Dallas studying Computer Science.</p>
+                </div>
+                <h3> Education: </h3>
+                <ul>
+                    <li>Bachelors of Science in Computer Science, University of Texas at Dallas</li>
+                </ul>
+                <h3>Skills:</h3> 
+                <ul>
+                    <li>Java</li>
+                    <li>C++</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                </ul>
+                <h3>Certifications:</h3>
+                <ul>
+                    <li>A</li>
+                </ul>
+            </div>
         </section>
 
 
         <!--Projects Section-->
         <section id="projects">
-            <h3>Projects</h3>
-
-            <hr>
+            <h2 class="title">Projects</h2>
         </section>
 
 
         <!--Contact Me Section-->
         <section id="contact">
-            <h3>Contact Details</h3>
+            <h2 class="title">Contact Details</h2>
             <p>Feel free to reach out to me!</p>
             <p>I am open to opportunities that will help me grow and improve my skills. I am also open to work within the interdisciplinaries of Computer Science and other fields to gain new perspectives.</p>
             <a href="mailto:neema.vidhika@gmail.com"><img src="./Images/gmail.png" alt="Email me" width="60"/></a>
             <a href="https://www.linkedin.com/in/vidhika-neema" target="_blank"><img src="./Images/linkedin.png" alt="Linkedin" width="50"/></a>
             <a href="https://github.com/Vidhika17" target="_blank"><img src="./Images/github.png" alt="GitHub" width="50"/></a>
         </section>
-
+        <footer>
+            <small>
+                Copyright © Vidhika Neema. All Rights Reserved.
+            </small>
+        </footer>
+        <script src="./index.js"></script>
     </body>
-
-    <footer>
-        <small>
-            Copyright © Vidhika Neema. All Rights Reserved.
-        </small>
-    </footer>
 </html>

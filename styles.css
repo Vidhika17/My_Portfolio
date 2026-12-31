@@ -1,9 +1,95 @@
-h1{
-    text-align: center;
-    padding: 100px
+html,body{
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
 }
 nav {
     position: sticky;
     top: 0;
     z-index: 1000;
 }
+.nav-pills .nav-link{
+    color:#541A1A;
+    font-size: 1rem;
+}
+.nav-pills .nav-link.active{
+    background-color:#d3ab80;
+    color:#541A1A;
+}
+.nav-pills .nav-link:hover{
+    background-color:#dfc29f;
+}
+.navbar,.nav{
+    background-color:#e8dcd0;
+}
+#home{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #810B38;
+}
+#about{
+    min-height: 100vh;
+    background-color: #F1E2D1;
+    color: #541A1A;
+    padding: 2rem;
+}
+#projects{
+    min-height: 100vh;
+    background-color: #DCC3AA;
+    color: #541A1A;
+    padding: 2rem;
+}
+#contact{
+    min-height: 100vh;
+    background-color: #541A1A;
+    color:#EDEDCE;
+    padding: 2rem;
+}
+footer{
+    background-color: #541A1A;
+    color:#EDEDCE;
+    text-align:center;
+}
+section {
+    display: flow-root;
+    scroll-margin-top: 70px;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    text-align: center;
+    color: #EDEDCE;
+    font-size: 10vh; 
+    font-family: "Domine", serif;
+}
+h2{
+    text-align:center;
+    margin-bottom: 20px;
+    font-size: 3rem;
+    font-family: "Domine", serif;
+}
+h3{
+    margin-top: 20px;
+}
+
+.image{
+    flex-shrink: 0;
+}
+.summary{
+    display:flex;
+    align-items:flex-start;
+    gap: 25px;
+}
+.wrap-text{
+    flex: 1;
+}
+/* #about,#projects,#contact{
+    margin: 0px 10px;
+} */
+p{
+    font-size: 1rem;
+    font-family: "Libre Baskerville", serif;
+}
+
